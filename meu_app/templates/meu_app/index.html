@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Enquetes</title>
+</head>
+<body>
+    <h1>Lista de Perguntas Recentes</h1>
+
+    {% if latest_question_list %}
+        <ul>
+            {% for question in latest_question_list %}
+                <!-- Link dinâmico usando o ID da pergunta -->
+                <li><a href="{% url 'detail' question.id %}">{{ question.question_text }}</a></li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Nenhuma enquete disponível no momento.</p>
+    {% endif %}
+</body>
+</html>
