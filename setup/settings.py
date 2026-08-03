@@ -9,6 +9,7 @@ https://docs.djangoproject.com/en/6.0/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/6.0/ref/settings/
 """
+
 import os
 from pathlib import Path
 
@@ -25,7 +26,7 @@ SECRET_KEY = "django-insecure-ey%png$og-*i9fc-6fqosk4o$ob-^8#4+rk$rj71pxz!=n@tp@
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
 
 
 # Application definition
@@ -123,4 +124,6 @@ LOGIN_REDIRECT_URL = "/enquetes/"
 LOGOUT_REDIRECT_URL = "/accounts/login/"
 
 
-STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")
+
+ALLOWED_HOSTS = ["projeto-01-i5r1.onrender.com", "127.0.0.1", "localhost"]
